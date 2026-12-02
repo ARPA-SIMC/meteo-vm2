@@ -1,9 +1,9 @@
-%global releaseno 2
+%global releaseno 1
 # Note: define _srcarchivename in Travis build only.
 %{!?srcarchivename: %global srcarchivename %{name}-%{version}-%{releaseno}}
 
 Name:           meteo-vm2
-Version:        2.1.2
+Version:        2.1.3
 Release:        %{releaseno}%{?dist}
 Summary:        C++ library for VM2 data 
 
@@ -105,6 +105,9 @@ VM2 decoding/encoding library - SIMC config files
 /sbin/ldconfig
 
 %changelog
+* Tue Dec 2 2026 Caterina Toscano <ctoscano@arpae.it> - 2.1.3-1
+- Stazioni 53464-53467 e cambio nomi stazoni
+
 * Mon Nov 23 2026 Caterina Toscano <ctoscano@arpae.it> - 2.1.2-2
 - Fix
 
